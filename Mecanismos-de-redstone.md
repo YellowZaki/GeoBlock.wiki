@@ -17,4 +17,5 @@ Una alternativa es usar bloques observadores, para detectar el crecimiento de un
 Observa que cuando crece una caña de azúcar, solo se mueve un pistón para quitar esa caña.
 
 Ejemplo granja de azúcar: https://www.youtube.com/watch?v=TzCRqp2Gj6g
+
 Ejemplo calabazas/sandía: https://www.youtube.com/watch?v=9x9KUDGS8jw
