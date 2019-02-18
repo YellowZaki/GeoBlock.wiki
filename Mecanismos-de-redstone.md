@@ -6,7 +6,8 @@ En GeoBlock solo se permiten mecanismos de redstone eficientes, esto son aquello
 ![](https://i.imgur.com/hVEClWB.png)
 
 
-Observa que cada vez que crece algo, se activan todos los pistones y antorchas de la fila.
+Observa que cada vez que crece algo, se activan todos los pistones y antorchas de la fila, lo cuál es MUY INEFICIENTE.
+
 Una alternativa es usar bloques observadores, para detectar el crecimiento de un solo fruto y solo empujar ese fruto.
 
 
