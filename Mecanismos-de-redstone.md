@@ -1,6 +1,6 @@
 En GeoBlock solo se permiten mecanismos de redstone eficientes, esto son aquellos que solo se activan cuando son necesarios.
 
-##1. Granjas de calabaza/sandía/caña...
+## 1. Granjas de calabaza/sandía/caña...
 
 
 ![](https://i.imgur.com/hVEClWB.png)
