@@ -19,3 +19,8 @@ Observa que cuando crece una caña de azúcar, solo se mueve un pistón para qui
 Ejemplo granja de azúcar: https://www.youtube.com/watch?v=TzCRqp2Gj6g
 
 Ejemplo calabazas/sandía: https://www.youtube.com/watch?v=9x9KUDGS8jw
+
+
+# ¿Qué hacer si has llegado al límite?
+
+Si has llegado al límite y todos tus mecanismos son eficientes, puedes pedir un aumento de tu límite a contacto@geoblock.es indicando a qué limite has llegado y tu nombre de usuario.
