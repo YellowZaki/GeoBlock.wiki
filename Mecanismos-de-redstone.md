@@ -2,16 +2,17 @@ En GeoBlock solo se permiten mecanismos de redstone eficientes, esto son aquello
 
 ## 1. Granjas de calabaza/sandía/caña...
 
-
-![](https://i.imgur.com/hVEClWB.png)
-
-
+<img src="https://i.imgur.com/hVEClWB.png" width="600"/>
+<br></br>
+<br></br>
 Observa que cada vez que crece algo, se activan todos los pistones y antorchas de la fila, lo cuál es MUY INEFICIENTE.
 
 Una alternativa es usar **bloques observadores**, para detectar el crecimiento de un solo fruto y solo empujar ese fruto.
+<br></br>
+<br></br>
+<br></br>
+<img src="https://i.imgur.com/cm6Q7IR.png" width="600"/>
 
-
-![](https://i.imgur.com/cm6Q7IR.png)
 
 
 Observa que cuando crece una caña de azúcar, solo se mueve un pistón para quitar esa caña.
@@ -26,6 +27,14 @@ Los generadores de roca con wither se activan todo el tiempo, por lo que se debe
 - **Límite de 30 pistones** por generador.
 - **Reloj de redstone** debe emitir el impulso cada **3 segundos o más**.
 
+
+
+
+
+
+<br></br>
+<br></br>
+<br></br>
 
 # ¿Qué hacer si has llegado al límite?
 
