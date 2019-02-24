@@ -27,6 +27,18 @@ Los generadores de roca con wither se activan todo el tiempo, por lo que se debe
 - **Límite de 30 pistones** por generador.
 - **Reloj de redstone** debe emitir el impulso cada **3 segundos o más**.
 
+## 3. Cualquier generador/granja que use relojes de redstone
+
+- Los relojes de redstone deben emitir los impulsos cada **3 segundos o más**.
+- No deben impulsar muchos mecanismos al mismo tiempo (pistones, etc)
+- Reducir al máximo el consumo de repetidores, antorchas de redstone...
+
+Ejemplo de generadores/granjas no permitidas:
+
+
+Este generador de roca usa unos 30 repetidores y muchas antorchas de redstone. Además, la velocidad es demasiado rápida.
+
+<img src="https://i.imgur.com/jVfTGZ9.png" width="600"/>
 
 
 
@@ -39,4 +51,5 @@ Los generadores de roca con wither se activan todo el tiempo, por lo que se debe
 # ¿Qué hacer si has llegado al límite?
 
 Si has llegado al límite y todos tus mecanismos son eficientes, puedes pedir un aumento de tu límite a contacto@geoblock.es indicando a qué limite has llegado y tu nombre de usuario.
+Un equipo revisará tu isla y PUEDE que aumentemos tu límite si todos tus mecanismos son eficientes.
 
