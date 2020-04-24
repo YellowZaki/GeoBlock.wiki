@@ -11,7 +11,7 @@ _El error se debe a un problema con la conexión a internet_
 1. Ve a la carpeta .minecraft
 2. Entra en la carpeta "server-resource-packs" (si no existe, créala)
 3. Mete este archivo dentro de la carpeta: 
-<a href="https://github.com/YellowZaki/GeoBlock/raw/master/server-resource-packs/3a2691ad3b7ed91e44b7b31e03fc45eaab0380d5" style="color:#32aaf3;">Haz click para descargar el último archivo (24/04/2020)</a>
+<a href="https://github.com/YellowZaki/GeoBlock/raw/master/server-resource-packs/2c4d47f8286653b871ab3047dea106fb1a7b02d4" style="color:#32aaf3;">Haz click para descargar el último archivo (25/04/2020)</a>
 4. Ya deberías poder entrar.
 
 **ATENCIÓN:** cada vez que se actualice el pack de versión, tendrás que repetir el procedimiento de arriba (el archivo cambia).
