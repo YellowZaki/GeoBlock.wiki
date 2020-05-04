@@ -50,7 +50,5 @@ Este generador de roca usa unos 30 repetidores y muchas antorchas de redstone. A
 
 # ¿Qué hacer si has llegado al límite?
 
-Si has llegado al límite y todos tus mecanismos son eficientes, puedes pedir un aumento de tu límite desde https://web.geoblock.es/contacto.php indicando a qué limite has llegado.
-Un equipo revisará tu isla y PUEDE que aumentemos tu límite si todos tus mecanismos son eficientes.
-Nota: nos reservamos el derecho a no aumentar el límite. Si no recibes respuesta, no insistas.
+Si has llegado al límite próximamente podrás mejorarlo con pequeños retos.
 
