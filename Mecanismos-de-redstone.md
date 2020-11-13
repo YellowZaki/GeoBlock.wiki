@@ -5,7 +5,7 @@ En GeoBlock solo se permiten mecanismos de redstone eficientes, esto son aquello
 <img src="https://i.imgur.com/hVEClWB.png" width="600"/>
 <br></br>
 <br></br>
-Observa que cada vez que crece algo, se activan todos los pistones y antorchas de la fila, lo cuál es MUY INEFICIENTE.
+Observa que cada vez que crece algo, se activan todos los pistones y antorchas de la fila, lo cuál es MUY INEFICIENTE. Igualmente si fuese un reloj de redstone, también se considera INEFICIENTE.
 
 Una alternativa es usar **bloques observadores**, para detectar el crecimiento de un solo fruto y solo empujar ese fruto.
 <br></br>
@@ -29,6 +29,7 @@ Los generadores de roca con wither se activan todo el tiempo, por lo que se debe
 
 ## 3. Cualquier generador/granja que use relojes de redstone
 
+- Solo permitidos cuando es imposible hacer la granja de otra forma sin reloj.
 - Los relojes de redstone deben emitir los impulsos cada **3 segundos o más**.
 - No deben impulsar muchos mecanismos al mismo tiempo (pistones, etc)
 - Reducir al máximo el consumo de repetidores, antorchas de redstone...
