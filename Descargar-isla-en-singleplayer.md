@@ -2,7 +2,7 @@
 ***
 
 
-Pasos a seguir:
+Pasos a seguir (se recomienda hacerlo con Minecraft 1.16.5):
 
 1. Agrega el servidor **geoblock.es:1234** y entra a él.
 ![](https://i.imgur.com/w7BORCP.png)
